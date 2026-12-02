@@ -1,0 +1,10 @@
+{
+  "required": false,
+  "package": "com.toolvision.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HeldItemRendererMixin",
+    "LivingEntityMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
